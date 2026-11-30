@@ -1,0 +1,3 @@
+asset_id,asset_name,owner,environment,ip_or_url,testing_allowed,excluded_actions,approved_window,evidence_classification
+LAB-01,Metasploitable2,Vikash,VirtualBox NatNetwork,10.0.2.3,Yes,No DOS or host pivoting,Vikash,Confidential training evidence
+LAB-02,Kali Linux,Vikash,VirtualBox NatNetwork,10.0.2.15,Yes,No external internet,Vikash,Confidential training evidence
